@@ -2,6 +2,12 @@
 
 Hi! This is my first dictionary web app. I made it to help people find word meanings easily.
 
+## 🌐 Live Demo
+
+You can try my app here: [Live Demo](https://triptigayakwad.github.io/Mern-Major-Project-/)
+
+
+
 ## What does this app do?
 
 - You can search for any English word
@@ -79,7 +85,7 @@ Try searching for these words:
 ## Credits:
 
 - Dictionary data from: https://dictionaryapi.dev/
-- Made by: [Tripti Gayakwad]
+- Made by: Tripti Gayakwad
 - Guided by: Mrunmay Ukey 
 
 
