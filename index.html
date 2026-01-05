@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dictionary App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 English Dictionary</h1>
+            <p>Search for any English word to get its meaning!</p>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="wordInput" placeholder="Enter an English word...">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div id="errorMessage" class="error-message"></div>
+        
+        <div id="loadingMessage" class="loading">Searching...</div>
+
+        <div id="wordResult" class="word-result"></div>
+    </div>
+</body>
+</html>
